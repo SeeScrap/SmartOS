@@ -140,7 +140,7 @@ src/gfx/      framebuffer, damage tracking, font, pictures
 src/board/    the board itself: panel, buttons, console
 src/ui/       what every app's screen is made of
 src/apps/     the apps
-src/tests/    every claim in the README, as code
+src/tests/    every claim in the documents, as code
 examples/     kernel_blink/, a separate project on the kernel alone
 tools/        the host side: shell driver, screenshots, image and font tools
 ```
@@ -153,8 +153,8 @@ python tools/boot_check.py      the board's self-tests, counted and named
 python tools/check_links.py     every link in the documents points at a file
 ```
 
-The README is the long version: each stage says what was built, what it
-measured, and - where it applies - what was got wrong first and how it was
+[docs/record/](docs/record/README.md) is the long version: each stage says
+what was built, what it measured, and - where it applies - what was got wrong first and how it was
 found. The mistakes are kept on purpose. They are the part worth reading.
 
 ## Things that are not done
@@ -162,9 +162,10 @@ found. The mistakes are kept on purpose. They are the part worth reading.
 Open, and a reasonable place to start:
 
 - **Live button presses** have still never been checked by hand; everything
-  about the buttons is proved with injected events (stage 3.6 in the README).
+  about the buttons is proved with injected events ([stage 3.6](docs/record/stage-3-display.md)).
 - **External keyboard and mouse** over USB host (stage 6.4c): the plan and the
-  obstacle - USB host wants the same pins as the console - are in the README.
+  obstacle - USB host wants the same pins as the console - are in
+  [the record](docs/record/stage-6-system-look.md).
 - **Sensors**: the device service has GPIO and ADC. I2C, SPI and pulse counting
   are not there yet (`src/os/dev.h`).
 - **Networking** beyond scanning: the radio comes up and surveys the band, but
